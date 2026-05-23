@@ -4,14 +4,33 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>TownStores(VarietyStore) | JajpurTown</title>
+<title>TownStores | JajpurTown</title>
 <meta name="description" content="A one-stop variety store offering plastics, cosmetics, and daily essentials for every household need.">
-<meta name="keywords" content="VarietyStore,Badabazar,JajpurTown">
+
 <link rel="stylesheet" href="style.css">
 
 <!-- Google Font -->
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
 </head>
+<script src="script.js"></script>
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/919827949565?text=I want to buy some products from your store."
+   class="floating-whatsapp"
+   target="_blank">
+
+   <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png"
+        alt="WhatsApp">
+
+</a>
+
+<!-- Floating Call Button -->
+<a href="tel:+919827949565"
+   class="floating-call">
+
+   📞
+
+</a>
+
 <body>
 
 <!-- NAVBAR -->
@@ -32,9 +51,9 @@
     <div class="overlay"></div>
 
     <div class="hero-content">
-        <h1>Trusted Variety Store in Jaipur</h1>
+        <h1>Trusted Variety Store in Jajpur</h1>
         <p>We are Serving Customers from 75 Years.</p>
-        <button>Contact Now</button>
+        <button>Contact Now<a href="tel:+919827949565"></a></button>
     </div>
 </section>
 <!-- ABOUT -->
@@ -77,51 +96,38 @@
         <img src="imgmain2.jpeg">
         <img src="imgmain1.jpeg">
     </div>
+
 </section>
+<form id="appointmentForm">
+
+  <input type="text" id="name" placeholder="Name" required>
+
+  <input type="text" id="phone" placeholder="Phone" required>
+
+  <textarea id="problem" placeholder="Describe Problem"></textarea>
+
+  <button type="submit">Book Appointment</button>
+
+</form>
 
 <!-- CONTACT -->
- <div class="floating-buttons">
-
-<a href="tel:+919853184336" class="call-btn">
-📞
-</a>
-
-<a href="https://wa.me/919853184336" class="whatsapp-btn">
-💬
-</a>
-
-</div>
 <section class="contact" id="contact">
     <h2>Contact Us</h2>
     <p>📍 Badabazar,Jajpur,Odisha</p>
     <p>Owner-Surendra Kumar Mishra📞 +91-8895388489</p>
     <p>Owner-Rabindra Kumar Mishra📞 +91-8917391565</p>
     <P>ESTD-1951</P>
-    <button onclick="callNow()">Call Now</button>
+   <a href="tel:+919827949565">
+  <button>Call Now</button> 
+</a>
 </section>
-<button onclick="makeCall()">Call Now</button>
-
-<button onclick="openWhatsApp()">WhatsApp</button>
-
-<script>
-
-function makeCall() {
-    window.location.href = "tel:+8895388489";
-}
-
-function openWhatsApp() {
-    window.location.href =
-    "https://wa.me/8895388489?text=Hello Seller i want";
-}
-
-</script>
 
 <!-- FOOTER -->
 <footer>
     <p>© 2026 TownStore</p>
 </footer>
 
-<script src="script.js"></script>
+
 
 </body>
 </html>

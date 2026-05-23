@@ -1,9 +1,40 @@
-function callNow() {
-    alert("Call: +91-8895388489 or +91-8917391565");
-}
+document.getElementById("appointmentForm")
+.addEventListener("submit", function(e) {
 
-function scrollToSection(id) {
-    document.getElementById(id).scrollIntoView({
-        behavior: "smooth"
+    e.preventDefault();
+
+    fetch("https://script.google.com/macros/s/AKfycbwKiL37CJ4W3Dwg2rdURXo9QQR-DXfAZt7U0cE6GR5JLb7tyKWQn92AP7bPe1OqYlWm/exec", {
+
+        method: "POST",
+
+        body: JSON.stringify({
+
+            name: document.getElementById("name").value,
+
+            phone: document.getElementById("phone").value,
+
+            problem: document.getElementById("problem").value
+
+        })
+
+    })
+
+    .then(res => res.json())
+
+    .then(data => {
+
+        alert("Form Submitted Successfully");
+
+        document.getElementById("appointmentForm").reset();
+
+    })
+
+    .catch(error => {
+
+        alert("Error submitting form");
+
+        console.error(error);
+
     });
-}
+
+});
