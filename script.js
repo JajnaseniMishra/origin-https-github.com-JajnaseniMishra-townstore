@@ -13,7 +13,7 @@ document.getElementById("appointmentForm")
 
             phone: document.getElementById("phone").value,
 
-            problem: document.getElementById("problem").value
+            "Things to Buy": document.getElementById("Things to Buy").value
 
         })
 
