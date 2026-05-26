@@ -3,25 +3,27 @@ document.getElementById("appointmentForm")
 
     e.preventDefault();
 
-    fetch("https://script.google.com/macros/s/AKfycbwKiL37CJ4W3Dwg2rdURXo9QQR-DXfAZt7U0cE6GR5JLb7tyKWQn92AP7bPe1OqYlWm/exec", {
+    const data = {
+        name: document.getElementById("name").value,
+        phone: document.getElementById("phone").value,
+        problem: document.getElementById("problem").value
+    };
+
+    fetch("https://script.google.com/macros/s/AKfycbwYbjdItuh_R5nruFMVS-FecTLf9fvRz2ae0fFm6jzYJkMue4DFgThw3FRvpnasAau1/exec", {
 
         method: "POST",
 
-        body: JSON.stringify({
+        mode: "no-cors",
 
-            name: document.getElementById("name").value,
+        headers: {
+            "Content-Type": "application/json"
+        },
 
-            phone: document.getElementById("phone").value,
-
-            "Things to Buy": document.getElementById("Things to Buy").value
-
-        })
+        body: JSON.stringify(data)
 
     })
 
-    .then(res => res.json())
-
-    .then(data => {
+    .then(() => {
 
         alert("Form Submitted Successfully");
 
@@ -31,9 +33,9 @@ document.getElementById("appointmentForm")
 
     .catch(error => {
 
-        alert("Error submitting form");
-
         console.error(error);
+
+        alert("Error submitting form");
 
     });
 
